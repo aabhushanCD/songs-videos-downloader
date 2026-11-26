@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+downloads/
+.settings.json
+cookies.txt
+.streamlit/secrets.toml
